@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6q0329/v1
 canonical_location: https://kanripo.org/bkk/KR6q0329/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 無見先覩禪師語錄
   identifiers:
@@ -21,13 +21,13 @@ editions:
 - short: X
 assets:
   parts:
-  - {seq: 0, filename: KR6q0329_000.yaml, hash: 'sha256:025f5f0c34513320503323b4e9bc9bbd97a3663e857187f2b27ea14c7b994499'}
-  - {seq: 1, filename: KR6q0329_001.yaml, hash: 'sha256:e28241f3148d09969803e831a36ce9e068997e977c1ea79c818f79ce5c824a6f'}
-  - {seq: 2, filename: KR6q0329_002.yaml, hash: 'sha256:cbee12f079bcc6591225a60a391c9185558cbfcb13fbb861a47ad752059b41b6'}
+  - {seq: 0, filename: KR6q0329_000.yaml, hash: 'sha256:859818e3eeaf7cc7fff6412ce4bf4a5e04e550297062b809832d53c738243f28'}
+  - {seq: 1, filename: KR6q0329_001.yaml, hash: 'sha256:949278d3f4468d6a3b60352bee81e853e48b06810d2119a8639297f6be1f43c4'}
+  - {seq: 2, filename: KR6q0329_002.yaml, hash: 'sha256:97d79a91f1f8ea0d1fa25698a4a0da474569ad5b87c1f9809384af8442e50d83'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6q0329_000.markers.yaml, hash: 'sha256:9f2f5f66ba5583dcca132b588b35287db061196a3c4988ee134611b6511807ed'}
-  - {seq: 1, role: markers, filename: assets/KR6q0329_001.markers.yaml, hash: 'sha256:ba4b93bdc2de3ad628a65af73f9b7818d6a4e65fd497457e58d20a53a543a3f3'}
-  - {seq: 2, role: markers, filename: assets/KR6q0329_002.markers.yaml, hash: 'sha256:45a70a4710b7c1d0db4c2db5ebc6692eed39a3712b938ced7d8fb50d67fc42a5'}
+  - {seq: 0, role: markers, filename: assets/KR6q0329_000.markers.yaml, hash: 'sha256:6421fe33e0f1516e78327af01e8d3ff65f8ac3601cd8a7b3b59948eeb7937702'}
+  - {seq: 1, role: markers, filename: assets/KR6q0329_001.markers.yaml, hash: 'sha256:d3e83f8fc406092b9441b9606b655d9a4e6ee737825ce8075df956f71f444cf5'}
+  - {seq: 2, role: markers, filename: assets/KR6q0329_002.markers.yaml, hash: 'sha256:e0438a89fdbfb4ae4fba127c51f8b3fc6943cb767f1dec8d234f8f683d3a5931'}
 table_of_contents:
 - ref:
     seq: 0
@@ -1401,4 +1401,7 @@ table_of_contents:
   label: No. 1396-G 無見覩和尚語錄䟦
   type: mulu
   level: 1
-hash: sha256:2d12d38ddff556a7b19c57127354fd130abe83a9dad28489e3a3daa6bf433c00
+hash: sha256:1fbdd6b9d986143844568278ecd9f75ec9dc410f9fc6be293ba64922375c47aa
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
