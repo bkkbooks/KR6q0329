@@ -21,11 +21,11 @@ editions:
 - short: X
 assets:
   parts:
-  - {seq: 0, filename: KR6q0329_000.yaml, hash: 'sha256:859818e3eeaf7cc7fff6412ce4bf4a5e04e550297062b809832d53c738243f28'}
+  - {seq: 0, filename: KR6q0329_000.yaml, hash: 'sha256:72f59009dec64a228cd32a7bf2da953a3075c42c938c03fff12aa3b28c76211e'}
   - {seq: 1, filename: KR6q0329_001.yaml, hash: 'sha256:949278d3f4468d6a3b60352bee81e853e48b06810d2119a8639297f6be1f43c4'}
   - {seq: 2, filename: KR6q0329_002.yaml, hash: 'sha256:97d79a91f1f8ea0d1fa25698a4a0da474569ad5b87c1f9809384af8442e50d83'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6q0329_000.markers.yaml, hash: 'sha256:6421fe33e0f1516e78327af01e8d3ff65f8ac3601cd8a7b3b59948eeb7937702'}
+  - {seq: 0, role: markers, filename: assets/KR6q0329_000.markers.yaml, hash: 'sha256:0fcd790c6c8cb4b50f6b46863c80c2246b3453aa242b5398d68bdabccdfb245e'}
   - {seq: 1, role: markers, filename: assets/KR6q0329_001.markers.yaml, hash: 'sha256:d3e83f8fc406092b9441b9606b655d9a4e6ee737825ce8075df956f71f444cf5'}
   - {seq: 2, role: markers, filename: assets/KR6q0329_002.markers.yaml, hash: 'sha256:e0438a89fdbfb4ae4fba127c51f8b3fc6943cb767f1dec8d234f8f683d3a5931'}
 table_of_contents:
@@ -33,7 +33,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6q0329_X_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: No. 1396-A 天台無見覩禪師語錄序
@@ -43,7 +43,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6q0329_X_000-mulu-2
     span:
-    - front
+    - body
     - 430
     - 430
   label: No. 1396-B 無見覩禪師語錄序
@@ -53,7 +53,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6q0329_X_000-mulu-3
     span:
-    - front
+    - body
     - 949
     - 949
   label: No. 1396-C 與譚祭酒書
@@ -63,7 +63,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6q0329_X_000-mulu-4
     span:
-    - front
+    - body
     - 1051
     - 1051
   label: 無見和尚語錄目錄
@@ -1401,7 +1401,7 @@ table_of_contents:
   label: No. 1396-G 無見覩和尚語錄䟦
   type: mulu
   level: 1
-hash: sha256:1fbdd6b9d986143844568278ecd9f75ec9dc410f9fc6be293ba64922375c47aa
+hash: sha256:6586eff8db39db778cfb51af571d6167b11a2e275c113f70b8227d3ccec455a4
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20

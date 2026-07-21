@@ -19,11 +19,11 @@ metadata:
     short: X
 assets:
   parts:
-  - {seq: 0, filename: KR6q0329_000-X.yaml, hash: 'sha256:025f5f0c34513320503323b4e9bc9bbd97a3663e857187f2b27ea14c7b994499'}
+  - {seq: 0, filename: KR6q0329_000-X.yaml, hash: 'sha256:bc0ecccdd44b264a14cc352ec699ba613bd71197593383095dbb672f991e3645'}
   - {seq: 1, filename: KR6q0329_001-X.yaml, hash: 'sha256:e28241f3148d09969803e831a36ce9e068997e977c1ea79c818f79ce5c824a6f'}
   - {seq: 2, filename: KR6q0329_002-X.yaml, hash: 'sha256:cbee12f079bcc6591225a60a391c9185558cbfcb13fbb861a47ad752059b41b6'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6q0329_000-X.markers.yaml, hash: 'sha256:882b03bf4102131567836c02a7657af58d2c864cad9a1b61976bb4b12a965e2a'}
+  - {seq: 0, role: markers, filename: assets/KR6q0329_000-X.markers.yaml, hash: 'sha256:b12ffbab68071531ab4988d749d72aa24a741ca1b64afd3e79a0c013a77e9b02'}
   - {seq: 1, role: markers, filename: assets/KR6q0329_001-X.markers.yaml, hash: 'sha256:c9bff8d762038cff8a8a393872da1a00db091b7b208be62640af345071eabfdd'}
   - {seq: 2, role: markers, filename: assets/KR6q0329_002-X.markers.yaml, hash: 'sha256:6378d9dc8c056ee392704ae7a57ae81e17ec23277eab1e263f63e8d43d2118d7'}
 table_of_contents:
@@ -31,7 +31,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6q0329_X_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: No. 1396-A 天台無見覩禪師語錄序
@@ -41,7 +41,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6q0329_X_000-mulu-2
     span:
-    - front
+    - body
     - 430
     - 430
   label: No. 1396-B 無見覩禪師語錄序
@@ -51,7 +51,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6q0329_X_000-mulu-3
     span:
-    - front
+    - body
     - 949
     - 949
   label: No. 1396-C 與譚祭酒書
@@ -61,7 +61,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6q0329_X_000-mulu-4
     span:
-    - front
+    - body
     - 1051
     - 1051
   label: 無見和尚語錄目錄
@@ -1399,4 +1399,4 @@ table_of_contents:
   label: No. 1396-G 無見覩和尚語錄䟦
   type: mulu
   level: 1
-hash: sha256:18a9f10876f7c01a33fd0e80e97219198cb0a792571310df86130d66eeafcef7
+hash: sha256:215b5e8e786a8a5d22ee45827d9115da2ad52acd5f7240f31a36a74a58a2d461
